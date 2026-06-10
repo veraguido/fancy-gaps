@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fancy-gaps"
+          path="/org/gnome/shell/extensions/fancy-gaps/">
+
+    <key name="outer-gap" type="i">
+      <default>8</default>
+      <range min="0" max="200"/>
+      <summary>Outer gap</summary>
+      <description>Gap in pixels between windows and the edges of the work area (screen edges, minus panels).</description>
+    </key>
+
+    <key name="inner-gap" type="i">
+      <default>8</default>
+      <range min="0" max="200"/>
+      <summary>Inner gap</summary>
+      <description>Gap in pixels between adjacent tiled windows.</description>
+    </key>
+
+    <key name="apply-to-maximized" type="b">
+      <default>true</default>
+      <summary>Apply to maximized windows</summary>
+      <description>Whether to shrink fully maximized windows so they have a gap around them.</description>
+    </key>
+
+    <key name="apply-to-tiled" type="b">
+      <default>true</default>
+      <summary>Apply to tiled windows</summary>
+      <description>Whether to add gaps to edge-tiled (half-screen) windows.</description>
+    </key>
+
+  </schema>
+</schemalist>

@@ -1,0 +1,9 @@
+{
+  "uuid": "fancy-gaps@guido.local",
+  "name": "Fancy Gaps",
+  "description": "Adds a configurable gap (in pixels) around maximized and tiled windows. Applies both outer gaps (between windows and screen edges) and inner gaps (between adjacent tiled windows) automatically. Multi-monitor aware.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.fancy-gaps",
+  "url": "https://github.com/guido-vera/fancy-gaps",
+  "version": 1
+}
